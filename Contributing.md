@@ -1,6 +1,7 @@
-Contributing
-============
+(The page "Contributing" is only in [my hynekcer/django-salesforce](https://github.com/hynekcer/django-salesforce/) repository.) 
 
+Contributing
+============ 
 Any patches to master [django-salesforce](https://github.com/django-salesforce/django-salesforce/) are welcome. I will usually fix other people's code by my next commit to preserve following rules after all my commits:
 
 My code style that is similar to Django style:
