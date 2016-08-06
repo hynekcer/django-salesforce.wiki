@@ -1,4 +1,4 @@
-(The page "Contributing" is only in [my hynekcer/django-salesforce](https://github.com/hynekcer/django-salesforce/) repository.) 
+(This page "Contributing" is only in [my hynekcer/django-salesforce](https://github.com/hynekcer/django-salesforce/) repository.) 
 
 Contributing
 ============ 
