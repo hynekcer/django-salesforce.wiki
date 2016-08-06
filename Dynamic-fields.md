@@ -1,4 +1,4 @@
-<sub>Blog page</sub>
+<sub>Blog page - exist here only, not on the main site</sub>
 
 My frequent problem in development for Salesforce is: "How many existing fields should I add to the model? How much details about them? How to develop for a second company with very similar object structure and some simple specific fields? It is *nice* that a model can be exported by inspectdb, but how to document that some fields must be interpreted differently than by auto-detection?"
 
