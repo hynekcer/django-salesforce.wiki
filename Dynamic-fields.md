@@ -31,8 +31,12 @@ my_app/models.py
 
         class Meta:
             db_table = 'Contact'
-            # Example: explicit name, two names by pattern, all custom fields, but no that starts by string 'deny'
-            dynamic_field_patterns = models_template, ['Shipping.*', 'Last.*Id', '-deny.*', '.*__c']
+            # Example: explicit name case insensitive, two names by pattern, all custom
+            # fields, but no name that starts by string 'deny'-
+            dynamic_field_patterns = models_template, ['ShippingAddress',
+                                                       'Last.*Id',
+                                                       '-deny.*',
+                                                       '.*__c']
 ```
 
 I like this e.g. for exploration of data in an interactive session. I set much wider models that I expect to be necessary.
