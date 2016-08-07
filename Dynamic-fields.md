@@ -46,3 +46,9 @@ I expect that the current implementation can remain functional during the life o
 All details can be found in the long docs string of internal function `salesforce.models.make_dynamic_fields()`. Two demo examples can be found in `salesforce.testrunner.example.models.Organization` and `tests.inspectdb.dependent_model.models` (static combined example and one with pattern `'.*'` and a model regularly rewritten by `tests/inspectdb/test.sh`.
 
 An advantage of the current solution is that it should work also with sqlite databases and application unit tests can run equally fast as now with sqlite. No migrations are necessary in tests with sqlite.
+
+---
+
+Notes:
+
+It could be useful to set only the basic information for model fields. All read-only fields need not be set too in details. Many attributes are not important in the part of model that is frequently read, like `max_length`, `sf_readonly`, `default=models.DEFAULTED_ON_CREATE` etc. The can be more "dynamic" i.e. read from an external file.
