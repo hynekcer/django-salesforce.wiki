@@ -13,3 +13,5 @@ More about my style:
 - If I see something omitted before sending a pull request, I squash the fix commit with the right fixed commit, so that all tests pass on every commit. (I test by [tox](https://tox.readthedocs.io/), see the tox.ini) If not possible to easily fix a bug, I decorate the test by `@expectedFailureIf(QUIET_KNOWN_BUGS)`, so that unexpected bugs and all bugs can be easily caught.
 - Any code in this repository (hynekcer/django-salesforce) can be frequently rewritten (deleted), until a pull request has been sent to the master repository or a link has been written anywhere by me. That's better for the increasing quality and good enough for transparency.
 - (A accepted this code style because the life time of one half of code is approximately two years, given by the time plan of supported Django releases and every code should be possible to be safely removed later together.)
+
+I hope it can be useful for reading my new code.
