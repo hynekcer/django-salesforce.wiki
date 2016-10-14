@@ -10,16 +10,21 @@ I'm inclined to a combination of an handwritten model (especially useful for For
 
 Example for the current implementation:
 
-``` python
-project/settings.py
+
+*project/settings.py*
+
     INSTALLED_APPS = (..., 'my_app', 'inspect_models_app')
-inspect_models/models.py
+
+*inspect_models_app/models.py*
+
     # exported model
     class Contact(models.Model):
-        # all fields
-my_app/models.py
+        # all fields ... automatically by inspectdb
+
+*my_app/models.py*
+
     try:
-        import inspect_models.models as models_template
+        import inspect_models_app.models as models_template
     except ImportError:
         # this is useful for the case that the model is half rewritten by an
         # interrupted inspectdb, to can run inspectdb again
@@ -37,6 +42,7 @@ my_app/models.py
                                                        'Last.*Id',
                                                        '-deny.*',
                                                        '.*__c']
+``` python
 ```
 
 I like this e.g. for exploration of data in an interactive session. I set much wider models that I expect to be necessary.
